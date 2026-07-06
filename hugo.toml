@@ -1,0 +1,65 @@
+baseURL = "https://lazyanderson.github.io/"
+defaultContentLanguage = "ko"
+locale = "ko"
+title = "나의 아카이브"
+theme = "PaperMod"
+timeZone = "Asia/Seoul"
+
+paginate = 10
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+pygmentsUseClasses = true
+
+[minify]
+  disableXML = true
+
+[params]
+  env = "production"
+  title = "나의 아카이브"
+  description = "글(에세이/기록)과 프로젝트를 아카이빙하는 개인 홈페이지"
+  author = "나"
+  DateFormat = "2006-01-02"
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  ShowShareButtons = false
+  ShowReadingTime = true
+  displayFullLangName = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  ShowWordCount = false
+  comments = false
+
+  [params.homeInfoParams]
+    Title = "안녕하세요 👋"
+    Content = "생각을 기록한 글과 그동안 만든 프로젝트를 모아두는 공간입니다."
+
+[[menu.main]]
+  identifier = "home"
+  name = "홈"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  identifier = "posts"
+  name = "글"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "projects"
+  name = "프로젝트"
+  url = "/projects/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "about"
+  name = "소개"
+  url = "/about/"
+  weight = 30
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
