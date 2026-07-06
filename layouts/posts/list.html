@@ -1,0 +1,17 @@
+{{- define "main" }}
+<header class="page-header">
+    {{- partial "breadcrumbs.html" . }}
+    <h1>{{ .Title }}</h1>
+</header>
+
+<ul class="text-list">
+    {{- range .RegularPages.ByDate.Reverse }}
+    <li>
+        <a href="{{ .Permalink }}">
+            <span class="text-list-date">{{ .Date.Format "2006.01.02" }}</span>
+            <span class="text-list-title">{{ .Title }}</span>
+        </a>
+    </li>
+    {{- end }}
+</ul>
+{{- end }}

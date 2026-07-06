@@ -1,7 +1,7 @@
 baseURL = "https://lazyanderson.github.io/"
 defaultContentLanguage = "ko"
 locale = "ko"
-title = "나의 아카이브"
+title = "活生/社會"
 theme = "PaperMod"
 timeZone = "Asia/Seoul"
 
@@ -17,12 +17,12 @@ pygmentsUseClasses = true
 
 [params]
   env = "production"
-  title = "나의 아카이브"
+  title = "活生/社會"
   description = "글(에세이/기록)과 프로젝트를 아카이빙하는 개인 홈페이지"
   author = "나"
   DateFormat = "2006-01-02"
   defaultTheme = "auto"
-  disableThemeToggle = false
+  disableThemeToggle = true
   ShowShareButtons = false
   ShowReadingTime = true
   displayFullLangName = true
@@ -32,10 +32,6 @@ pygmentsUseClasses = true
   ShowToc = true
   ShowWordCount = false
   comments = false
-
-  [params.homeInfoParams]
-    Title = "안녕하세요 👋"
-    Content = "생각을 기록한 글과 그동안 만든 프로젝트를 모아두는 공간입니다."
 
 [[menu.main]]
   identifier = "home"
@@ -48,6 +44,12 @@ pygmentsUseClasses = true
   name = "글"
   url = "/posts/"
   weight = 10
+
+[[menu.main]]
+  identifier = "reads"
+  name = "읽은글"
+  url = "/reads/"
+  weight = 15
 
 [[menu.main]]
   identifier = "projects"

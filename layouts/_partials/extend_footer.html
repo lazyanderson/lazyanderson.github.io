@@ -1,0 +1,34 @@
+{{- if .IsHome }}
+<div id="splash-screen">
+    <img id="splash-sloth" src="{{ "images/sloth-logo.png" | absURL }}" alt="活生/社會">
+</div>
+<style>
+    #splash-screen {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: #FD7308;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: opacity 0.4s ease;
+    }
+    #splash-sloth {
+        width: 45vw;
+        max-width: 320px;
+        min-width: 160px;
+        height: auto;
+    }
+</style>
+<script>
+    (function () {
+        var splash = document.getElementById("splash-screen");
+        if (!splash) return;
+        splash.addEventListener("click", function () {
+            splash.style.opacity = "0";
+            setTimeout(function () { splash.remove(); }, 400);
+        });
+    })();
+</script>
+{{- end }}

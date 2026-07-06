@@ -1,0 +1,15 @@
+{{- define "main" }}
+<header class="page-header">
+    {{- partial "breadcrumbs.html" . }}
+    <h1>{{ .Title }}</h1>
+</header>
+
+<div class="poster-grid">
+    {{- range .RegularPages.ByDate.Reverse }}
+    <a class="poster-item" href="{{ .Permalink }}">
+        <div class="poster-image"{{ with (.Params.cover).image }} style="background-image:url('{{ . | absURL }}')"{{ end }}></div>
+        <div class="poster-caption">{{ .Title }}</div>
+    </a>
+    {{- end }}
+</div>
+{{- end }}

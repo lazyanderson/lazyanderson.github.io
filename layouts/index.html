@@ -1,0 +1,17 @@
+{{- define "main" }}
+{{- $posts := where site.RegularPages "Section" "posts" }}
+{{- $projects := where site.RegularPages "Section" "projects" }}
+{{- $latest := (union $posts $projects).ByDate.Reverse | first 1 }}
+{{- range $latest }}
+<article class="latest-entry">
+    <h2 class="latest-entry-title">{{ .Title }}</h2>
+    <div class="latest-entry-date">{{ .Date.Format "2006.01.02" }}</div>
+    {{- with (.Params.cover).image }}
+    <div class="latest-entry-cover" style="background-image:url('{{ . | absURL }}')"></div>
+    {{- end }}
+    <div class="latest-entry-content">
+        {{ .Content }}
+    </div>
+</article>
+{{- end }}
+{{- end }}

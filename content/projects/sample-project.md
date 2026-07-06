@@ -4,6 +4,8 @@ date: 2026-07-01
 draft: false
 tags: ["프로젝트"]
 summary: "이 사이트를 만들면서 진행한 첫 번째 프로젝트 예시입니다."
+cover:
+  image: "images/sample-project-cover.png"
 ---
 
 ## 소개
